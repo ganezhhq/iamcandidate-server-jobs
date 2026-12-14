@@ -1,6 +1,24 @@
-# iamcandidate-server — IamCandidate backend
+<p align="center">
+  <img src="docs/readme/mark.png" alt="" width="84">
+</p>
 
-Serverless backend for the [IamCandidate frontend](../iamcandidate-ui/README.md): AWS SAM, API Gateway
+<h1 align="center">IamCandidate Backend — Job Search</h1>
+
+<p align="center">The IamCandidate serverless API with search across Jooble and company job boards.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-AWS_SAM-19a799" alt="platform AWS SAM">
+  <img src="https://img.shields.io/badge/runtime-Node.js_22-4e74d6" alt="runtime Node.js 22">
+  <img src="https://img.shields.io/badge/job_search-Jooble-7857df" alt="job search Jooble">
+</p>
+
+<p align="center"><strong><a href="#quick-start-local">Run locally</a> &nbsp;·&nbsp; <a href="src/services/job-search.service.ts">Job search service</a></strong></p>
+
+<p align="center">
+  <img src="docs/readme/overview.png" alt="Jooble and company-board sources feed the job search service and IamCandidate API" width="840">
+</p>
+
+Serverless backend for the [IamCandidate frontend](https://github.com/ganezhhq/iamcandidate-ui): AWS SAM, API Gateway
 HTTP API, Lambda (Node.js 22 + TypeScript), DynamoDB and S3. It implements exactly the data
 contract the frontend's service layer (`iamcandidate-ui/src/lib/services/contracts.ts`) already uses.
 
